@@ -1,4 +1,4 @@
-- update syncthing with `cd ext/syncthing/src/github.com/syncthing/syncthing/`, `git pull`, `git checkout *latest-release*` and commit
+- update syncthing with `cd ext/syncthing/src/github.com/syncthing/syncthing/`, `git fetch`, `git checkout -f *latest-release*` and commit
 - import translations with `tx pull -a` and commit
 - run `gradle lint` and check for fatal errors
 - run unit tests
