@@ -6,7 +6,7 @@
 - update `versionCode` and `versionName` fields in `src/main/AndroidManifest.xml`
 - commit, and tag with the version name
 - push commit and tag to Github
-- write changelog to Github releases and [Jenkins Configure](http://localhost:8081/job/Syncthing-Android-Release/configure)
+- write changelog to Github releases and [Jenkins Configure](http://android.syncthing.net/job/Syncthing-Android-Release/configure)
 - click Build Now in Jenkins
 
 F-Droid automatically builds based on the tag.
