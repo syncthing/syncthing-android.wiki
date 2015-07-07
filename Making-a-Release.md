@@ -3,7 +3,7 @@
 - run `gradle lint` and check for fatal errors
 - run unit tests
 - test if the app starts
-- update `versionCode` and `versionName` fields in `src/main/AndroidManifest.xml`
+- update `versionCode` and `versionName` fields in `build.gradle`
 - commit, and tag with the version name
 - push commit and tag to Github
 - write changelog to Github releases and [Jenkins Configure](http://android.syncthing.net/job/Syncthing-Android-Release/configure)
