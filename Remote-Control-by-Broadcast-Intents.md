@@ -1,12 +1,12 @@
 Syncthing can be controlled externally by sending Broadcast-Intents. Applications like Tasker, Llama or Automate now can start or stop Syncthing on behalf of the user.
 Use cases would be to run Syncthing only in special conditions like at home and charging, or once every night, ...
 
-Sending an intent with the action-string
-	"com.nutomic.syncthingandroid.action.START"
+Sending an intent with the action-string  
+	"com.nutomic.syncthingandroid.action.START"  
 will start Syncthing.
 
-Syncthing can be stopped by sending an intent with the action-string
-	"com.nutomic.syncthingandroid.action.STOP"
+Syncthing can be stopped by sending an intent with the action-string  
+	"com.nutomic.syncthingandroid.action.STOP"  
 
 If Syncthing is configured to „always run in background“ those intents are ignored and the configuration in Syncthing takes precedence over the intents – resulting in ignoring them.
 
