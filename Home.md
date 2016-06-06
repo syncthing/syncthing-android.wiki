@@ -1,6 +1,7 @@
 ## Welcome to the syncthing-android wiki!
 
-
+### Where are the config and key files?
+The config and key files are stored in the app's data folder. This folder can only be accessed with root, under `/data/data/com.nutomic.syncthingandroid/files`. If you don't have root, you use Settings -> Export config, which saves the config to `/sdcard/backups/syncthing/`. Later, you can import it with Settings -> Import config.
 
 ### Accessing the webGUI from a custom browser
 Since version v0.6.0, TLS is enabled by default. This is for security reasons as it encrypts all data between syncthing-android and the Syncthing program.
