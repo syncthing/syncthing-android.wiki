@@ -1,0 +1,24 @@
+### How can I access the config and key files?
+
+Use the import/export items in the app settings. This will use the folder `/sdcard/backups/syncthing/` for files. The actual files are stored in `/data/data/com.nutomic.syncthingandroid/files/` which can only be accessed with root.
+
+### What about SD card support?
+
+Syncthing can currently not write to external SD cards. This is not yet supported by the Go language. Relevant issues:
+https://github.com/syncthing/syncthing-android/issues/29
+https://github.com/golang/go/issues/10588
+
+### Why is Syncthing stopped after some time?
+
+Android 5.0+ automatically stops apps after some time, especially if they use a lot of CPU (like Syncthing). To avoid this, there are various options which might help:
+    Go to System Settings -> Battery -> Battery optimisation -> choose "All apps" -> pick Syncthing -> Set "Don't optimise"
+    In Syncthing-Android, go to Settings -> Experimental -> select "Keep CPU awake" and/or "Run with foreground service priority"
+
+### Sync as Root?
+
+Syncing files with root permissions is supported, but currently has many bugs. See this link for a list of known problems and workarounds:
+https://github.com/syncthing/syncthing-android/issues?q=is%3Aissue+is%3Aopen+label%3Aroot
+
+### How can I automate Syncthing?
+
+Syncthing-Android can be started and stopped by other apps with intents. See [Remote Control by Broadcast Intents](Remote-Control-by-Broadcast-Intents) for instructions.
