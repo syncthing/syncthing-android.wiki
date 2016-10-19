@@ -24,3 +24,9 @@ https://github.com/syncthing/syncthing-android/issues?q=is%3Aissue+is%3Aopen+lab
 ### How can I automate Syncthing?
 
 Syncthing-Android can be started and stopped by other apps with intents. See [Remote Control by Broadcast Intents](Remote-Control-by-Broadcast-Intents) for instructions.
+
+### How can I add a custom WebUI theme?
+
+You can add a custom WebUI theme, by placing it inside `gui` in the Android data directory of the app (usually `/storage/emulated/0/Android/data/com.nutomic.syncthingandroid/gui`).
+
+More info on (custom) themes in Syncthing can be found here: https://docs.syncthing.net/users/faq.html#i-don-t-like-the-gui-theme-can-it-be-changed
