@@ -8,6 +8,10 @@ Syncthing can currently not write to external SD cards. This is not yet supporte
 https://github.com/syncthing/syncthing-android/issues/29
 https://github.com/golang/go/issues/10588
 
+### Where are the logs?
+
+You can find the Syncthing logs in the app settings ("Debug" section). Additionally, logs are saved to the primary storage, under `Android/data/com.nutomic.syncthingandroid/files/syncthing.log`.
+
 ### Why is Syncthing stopped after some time?
 
 Android 5.0+ automatically stops apps after some time, especially if they use a lot of CPU (like Syncthing). To avoid this, there are various options which might help:
