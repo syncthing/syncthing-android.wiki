@@ -8,6 +8,8 @@ Syncthing can currently not write to external SD cards. This is not yet supporte
 https://github.com/syncthing/syncthing-android/issues/29
 https://github.com/golang/go/issues/10588
 
+You can use a external SD Card, if you format it as internal storage, so the SD card will be the new `/storage/emulated/0/` and will be encrypted and only usable in that phone.
+
 ### Where are the logs?
 
 You can find the Syncthing logs in the app settings ("Debug" section). Additionally, logs are saved to the primary storage, under `Android/data/com.nutomic.syncthingandroid/files/syncthing.log`.
