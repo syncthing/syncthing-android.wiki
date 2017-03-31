@@ -8,7 +8,10 @@ Syncthing can currently not write to external SD cards. This is not yet supporte
 https://github.com/syncthing/syncthing-android/issues/29
 https://github.com/golang/go/issues/10588
 
-You can use a external SD Card, if you format it as internal storage, so the SD card will be the new `/storage/emulated/0/` and will be encrypted and only usable in that phone.
+There are a few known workarounds
+* If you format the external SD Card as internal storage, the SD card will be the new `/storage/emulated/0/` and will be encrypted and only usable in that phone.
+* If you want a "Folder Master" / "Send Only" folder, you can create an empty file named `.stfolder` in the folder.
+* Create your destination folders under Syncthing's application-specific folder, e.g. `/storage/014A-7323/Android/data/com.nutomic.syncthingandroid/files`
 
 ### Where are the logs?
 
