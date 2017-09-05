@@ -17,6 +17,10 @@ There are a few known workarounds
 
 You can find the Syncthing logs in the app settings ("Debug" section). Additionally, logs are saved to the primary storage, under `Android/data/com.nutomic.syncthingandroid/files/syncthing.log`.
 
+### How to access the web interface from a browser?
+
+Open the URL at `http://localhost:8384`. You will be prompted to accept the SSL certificate. The username is `syncthing`, and the password is Syncthing's API key (you can find the API key in the settings in the web interface).
+
 ### Why is Syncthing stopped after some time?
 
 Android 5.0+ automatically stops apps after some time, especially if they use a lot of CPU (like Syncthing). To avoid this, there are various options which might help:
