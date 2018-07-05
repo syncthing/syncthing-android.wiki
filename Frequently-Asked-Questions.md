@@ -29,8 +29,18 @@ Android 5.0+ automatically stops apps after some time, especially if they use a 
 
 ### Sync as Root?
 
-Syncing files with root permissions is supported, but currently has many bugs. See this link for a list of known problems and workarounds:
-https://github.com/syncthing/syncthing-android/issues?q=is%3Aissue+is%3Aopen+label%3Aroot
+Syncing files with root permissions is supported. Using root privileges can be enabled in Settings > Experimental. Using root, you can sync folders on your external storage.
+Misconfigured sync folders pointing to Android's system paths may brick your phone or prevent it from booting.
+
+You should not attempt to sync the following files or folders:
+- /data *1)
+- /storage/abcd-efgh/Android *1)
+- /storage/abcd-efgh/Android/com.nutomic.syncthingandroid/files/syncthing.log *2)
+- /storage/abcd-efgh/WhatsApp *2)
+
+*1) If you'd like to backup app data, you can use third-party apps like TitaniumBackup or oandrbackup. Syncthing is not designed to replace an os specific backup utility.
+*2) Syncing constantly changing files like logs or databases is not supported.
+
 
 ### How can I automate Syncthing?
 
