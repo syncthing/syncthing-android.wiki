@@ -39,6 +39,7 @@ You should not attempt to sync the following files or folders:
 - /storage/abcd-efgh/WhatsApp *2)
 
 *1) If you'd like to backup app data, you can use third-party apps like TitaniumBackup or oandrbackup. Syncthing is not designed to replace an os specific backup utility.
+
 *2) Syncing constantly changing files like logs or databases is not supported.
 
 
