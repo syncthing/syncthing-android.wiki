@@ -9,7 +9,9 @@ The intents should be set to 'broadcast' rather than starting an activity of ser
 
 Tasker example action to start SyncThing:
 * Action: Send Intent
+
 ** Action: com.nutomic.syncthingandroid.action.START
+
 ** Type: None
 ** Mime type: [ leave empty ]
 ** Data: [ leave empty ]
