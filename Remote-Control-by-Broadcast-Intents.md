@@ -10,14 +10,14 @@ The intents should be set to 'broadcast' rather than starting an activity of ser
 Tasker example action to start SyncThing:
 * Action: Send Intent
 > Action: com.nutomic.syncthingandroid.action.START
-Type: None
-** Mime type: [ leave empty ]
-** Data: [ leave empty ]
-** Extra: [ leave empty ]
-** Package: com.nutomic.syncthingandroid
-** Class: [ leave empty ]
-** Target: Broadcast Receiver
-** Description: Start SyncThing
+> Type: None
+> Mime type: [ leave empty ]
+> Data: [ leave empty ]
+> Extra: [ leave empty ]
+> Package: com.nutomic.syncthingandroid
+> Class: [ leave empty ]
+> Target: Broadcast Receiver
+> Description: Start SyncThing
 
 If SyncThing is configured to *Always run in background* those intents are ignored and the configuration in Syncthing takes precedence over the intents – resulting in ignoring them.
 
