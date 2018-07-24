@@ -12,12 +12,19 @@ Tasker example action to start SyncThing:
 > Action: com.nutomic.syncthingandroid.action.START
 
 > Type: None
+
 > Mime type: [ leave empty ]
+
 > Data: [ leave empty ]
+
 > Extra: [ leave empty ]
+
 > Package: com.nutomic.syncthingandroid
+
 > Class: [ leave empty ]
+
 > Target: Broadcast Receiver
+
 > Description: Start SyncThing
 
 If SyncThing is configured to *Always run in background* those intents are ignored and the configuration in Syncthing takes precedence over the intents – resulting in ignoring them.
