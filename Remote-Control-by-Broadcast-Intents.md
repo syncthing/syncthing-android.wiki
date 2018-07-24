@@ -32,7 +32,3 @@ If SyncThing is configured to *Always run in background* those intents are ignor
 For the **Automate** app there is an example-flow available in the Automate-Community that demonstrates the start- and the stop-intent. Search for *SyncThing*. ;-)
 
 Note for developers: If you run a debug build of the app, the correct package name is "com.nutomic.syncthingandroid.debug".
-
-***
-
-***
