@@ -9,8 +9,7 @@ The intents should be set to 'broadcast' rather than starting an activity of ser
 
 Tasker example action to start SyncThing:
 * Action: Send Intent
-
-** Action: com.nutomic.syncthingandroid.action.START
+> Action: com.nutomic.syncthingandroid.action.START
 
 ** Type: None
 ** Mime type: [ leave empty ]
@@ -25,3 +24,7 @@ If SyncThing is configured to *Always run in background* those intents are ignor
 
 For the **Automate** app there is an example-flow available in the Automate-Community that demonstrates the start- and the stop-intent. Search for *SyncThing*. ;-)
 
+
+***
+
+***
