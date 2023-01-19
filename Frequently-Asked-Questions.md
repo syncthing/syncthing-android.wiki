@@ -4,7 +4,7 @@ Use the import/export items in the app settings. This will use the folder `/sdca
 
 ### What about SD card support?
 
-Starting with Android 10, Syncthing can again write to external SD cards. There are some other limitations imposed by Android though (e.g. no access to data in other apps private folders).
+Starting with Android 11 (maybe 10 [1]), Syncthing can again write to external SD cards. There are some other limitations imposed by Android though (e.g. no access to data in other apps private folders).
 
 In Android 9 and lower Syncthing can not write to external SD cards, but there are a few known workarounds:
 * If you format the external SD Card as internal storage, the SD card will be the new `/storage/emulated/0/` and will be encrypted and only usable in that phone.
@@ -12,6 +12,8 @@ In Android 9 and lower Syncthing can not write to external SD cards, but there a
 * Create your destination folders under Syncthing's application-specific folder, e.g. `/storage/014A-7323/Android/data/com.nutomic.syncthingandroid/files`.
 * If you want the data scannable by Android's Media Storage service (e.g. for music), create your destination folders under Syncthing's media folder, e.g. `/storage/014A-7323/Android/media/com.nutomic.syncthingandroid/music`.
 * If on a rooted phone running Nougat or Marshmallow, try using [this Xposed module](https://play.google.com/store/apps/details?id=com.balamurugan.marshmallowsdfix) to give Syncthing permission to write to the SD card.
+
+[1] There are conflicting reports for android 10 whether it works or not. There's definitely an issue with picking a folder, where the user is told that there's no write access - that might just be a folder picker issue though. Or maybe it really can't write - if anyone debugs this and finds out, please let us know.
 
 ### Where are the logs?
 
